@@ -1,4 +1,4 @@
-# SciRAG-UQ
+### SciRAG-UQ
 
 **Uncertainty-Aware Multi-Source Retrieval-Augmented Generation for Scientific Literature Synthesis**
 
